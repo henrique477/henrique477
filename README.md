@@ -20,14 +20,18 @@ Busco **estágio em Dados/BI, Banco de Dados (Oracle SQL) ou Desenvolvimento**.
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
+### 💼 Experiência
+- **Assistente de Vendas** · Sider Comercial Industrial · jun/2025 – fev/2026
+- **Analista de Atendimento Bilíngue Jr.** · Conduent · out/2024 – dez/2024
+
 ### 📈 Projeto em destaque: Personal Market Monitor
 Aplicação em **Python + Streamlit** que busca cotações de ouro (XAU/USD) e Bitcoin em tempo real (API do Yahoo Finance), calcula indicadores técnicos (RSI e média móvel de 20 períodos) e mantém um diário de operações salvo em CSV, com a curva de capital.
 
 ### 🎓 Certificações
 - Fundamentos para Análise de Dados (Microsoft e LinkedIn)
 - Formação Social e Sustentabilidade (FIAP, 2025)
-- ELTiS e Duolingo English Test (2024)
-- Excel, Python e Modelagem 3D (São Judas Academy, 2022)
+- ELTiS e Duolingo English Test
+- Excel, Python e Modelagem 3D (São Judas Academy)
 
 ### 📫 Contato
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Henrique%20Pav%C3%A3o-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/henrique-pav%C3%A3o-849407251/)
