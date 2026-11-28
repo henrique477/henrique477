@@ -22,7 +22,9 @@ Busco **estágio em Dados/BI, Banco de Dados (Oracle SQL) ou Desenvolvimento**.
 
 ### 💼 Experiência
 - **Assistente de Vendas** · Sider Comercial Industrial · jun/2025 – fev/2026
+  Análise e balanceamento de dados no **Power BI**, atendimento a clientes, orçamentos, follow-up de pedidos e reuniões em inglês
 - **Analista de Atendimento Bilíngue Jr.** · Conduent · out/2024 – dez/2024
+  Atendimento a clientes em inglês
 
 ### 📈 Projeto em destaque: Personal Market Monitor
 Aplicação em **Python + Streamlit** que busca cotações de ouro (XAU/USD) e Bitcoin em tempo real (API do Yahoo Finance), calcula indicadores técnicos (RSI e média móvel de 20 períodos) e mantém um diário de operações salvo em CSV, com a curva de capital.
