@@ -21,9 +21,9 @@ Busco **estágio em Dados/BI, Banco de Dados (Oracle SQL) ou Desenvolvimento**.
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 ### 💼 Experiência
-- **Assistente de Vendas** · Sider Comercial Industrial · jun/2025 – fev/2026
+- **Assistente de Vendas** · Sider Comercial Industrial · jun/2025 – fev/2026<br>
   Análise e balanceamento de dados no **Power BI**, atendimento a clientes, orçamentos, follow-up de pedidos e reuniões em inglês
-- **Analista de Atendimento Bilíngue Jr.** · Conduent · out/2024 – dez/2024
+- **Analista de Atendimento Bilíngue Jr.** · Conduent · out/2024 – dez/2024<br>
   Atendimento a clientes em inglês
 
 ### 📈 Projeto em destaque: Personal Market Monitor
